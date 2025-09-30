@@ -6,3 +6,5 @@ function tekrarli(soz, herf) {
         console.log(false);
     }
 }
+
+tekrarli(prompt(soz),"a")
